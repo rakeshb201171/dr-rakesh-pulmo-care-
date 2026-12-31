@@ -1,0 +1,85 @@
+index.html.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr Rakesh Pulmo Care Centre</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#f3f8fb;color:#183247;line-height:1.6}
+header{background:#075985;color:white;text-align:center;padding:30px 15px}
+header h1{margin:0;font-size:27px}
+section{background:white;margin:15px;padding:20px;border-radius:12px}
+h2{color:#087e8b}
+.button{display:inline-block;background:#128c55;color:white;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:bold}
+footer{background:#075985;color:white;text-align:center;padding:18px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>DR RAKESH'S PULMO CARE CENTRE</h1>
+<p>Comprehensive Lung & Allergy Care</p>
+<p>കമ്പ്രീഹൻസീവ് ലങ് & അലർജി കെയർ</p>
+</header>
+
+<section>
+<h2>Welcome</h2>
+<p>Expert care for lung diseases, asthma, allergies, sleep disorders and diabetes.</p>
+<p>ശ്വാസകോശ രോഗങ്ങൾ, ആസ്ത്മ, അലർജി, ഉറക്കപ്രശ്നങ്ങൾ, പ്രമേഹം എന്നിവയ്ക്ക് വിദഗ്ധ ചികിത്സ.</p>
+</section>
+
+<section>
+<h2>About the Doctor</h2>
+<h3>Dr Rakesh Kumar B</h3>
+<p>MBBS, MD (Anaesthesia & Critical Care), MD (Pulmonary Medicine)</p>
+<p>Consultant Chest Physician & Pulmonologist</p>
+<p>Allergy and Asthma Specialist</p>
+<p>TCMC Registration: 38300</p>
+</section>
+
+<section>
+<h2>Our Services</h2>
+<ul>
+<li>Asthma and Allergy Management</li>
+<li>Chronic Cough and Breathlessness</li>
+<li>Allergic Rhinitis</li>
+<li>Interstitial Lung Disease</li>
+<li>Sleep Disorders and OSA</li>
+<li>Tuberculosis and Pneumonia</li>
+<li>Post-COVID Respiratory Problems</li>
+<li>Diabetes Management</li>
+<li>Allergen Immunotherapy</li>
+</ul>
+</section>
+
+<section>
+<h2>Investigations</h2>
+<ul>
+<li>Pulmonary Function Test (PFT)</li>
+<li>Sleep Study</li>
+<li>Allergy Skin Testing</li>
+<li>Incentive Spirometry</li>
+</ul>
+</section>
+
+<section>
+<h2>Consultation Locations</h2>
+<p><b>Kundara Hospital</b><br>Morning: 9 AM – 1 PM</p>
+<p><b>Vettikkavala</b><br>Monday, Wednesday & Friday<br>Morning: 7 AM – 8 AM<br>Evening: 7 PM – 9 PM</p>
+</section>
+
+<section style="text-align:center">
+<h2>Book Your Appointment</h2>
+<p>For appointments and enquiries:</p>
+<a class="button" href="https://wa.me/916238983770">BOOK VIA WHATSAPP</a>
+<p>Phone: 6238983770</p>
+</section>
+
+<footer>
+<p>DR RAKESH'S PULMO CARE CENTRE</p>
+<p>Dedicated to Better Lung Health</p>
+</footer>
+
+</body>
+</html>
